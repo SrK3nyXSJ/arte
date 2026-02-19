@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial - Menu</title>
+    <style>
+        /* CSS: Estilo focado em botões grandes e limpos */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            color: #333;
+        }
+
+        h1 {
+            margin-bottom: 40px;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+        }
+
+        /* Botões Maiores e Estilizados */
+        .btn-link {
+            display: block;
+            text-decoration: none;
+            background-color: #ffffff;
+            color: #4a90e2;
+            text-align: center;
+            padding: 25px 30px; /* Aumentado o preenchimento */
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 12px;
+            border: 2px solid #4a90e2;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .btn-link:hover {
+            background-color: #4a90e2;
+            color: #ffffff;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(74, 144, 226, 0.2);
+        }
+
+        .btn-link:active {
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Selecione uma Frase</h1>
+
+    <div class="menu-container">
+        <a href="fraseum.html" class="btn-link">Ir para Frase 1</a>
+        <a href="frasedois.html" class="btn-link">Ir para Frase 2</a>
+        <a href="frasetres.html" class="btn-link">Ir para Frase 3</a>
+        <a href="frasequatro.html" class="btn-link">Ir para Frase 4</a>
+        <a href="frasecinco.html" class="btn-link">Ir para Frase 5</a>
+    </div>
+
+    <script>
+        // Log para confirmar que o script está carregado (opcional)
+        console.log("Menu carregado com sucesso.");
+    </script>
+
+</body>
+</html>
